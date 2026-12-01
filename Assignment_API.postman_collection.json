@@ -1,0 +1,298 @@
+{
+  "info": {
+    "_postman_id": "09835dd2-aa85-403b-8e0c-9d504fb730f4",
+    "name": "Assignment_API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "51051435",
+    "_collection_link": "https://go.postman.co/collection/51051435-09835dd2-aa85-403b-8e0c-9d504fb730f4?source=collection_link"
+  },
+  "item": [
+    {
+      "name": "Products",
+      "item": [
+        {
+          "name": "Select ALL",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/products/SelectAll.php",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "products",
+                "SelectAll.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Select One",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/products/SelectOne.php/11",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "products",
+                "SelectOne.php",
+                "11"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Create",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "name",
+                  "value": "keyboard",
+                  "type": "text",
+                  "uuid": "e47fbf92-bcce-4d84-94c1-a690f26762a5"
+                },
+                {
+                  "key": "code",
+                  "value": "ABC02",
+                  "type": "text",
+                  "uuid": "21ed773a-e368-46bd-9b56-1e8f0e180fd4"
+                },
+                {
+                  "key": "description",
+                  "value": "this is description",
+                  "type": "text",
+                  "uuid": "73b8f0c3-9738-47bc-84b8-6334be562fd0"
+                },
+                {
+                  "key": "price",
+                  "value": "140",
+                  "type": "text",
+                  "uuid": "0ab3acd0-77a7-4ca4-a5c6-0440de4f90c2"
+                },
+                {
+                  "key": "supplier_id",
+                  "value": "1",
+                  "type": "text",
+                  "uuid": "e2f235c8-c451-497c-a7a0-775f3a09506d"
+                },
+                {
+                  "key": "image",
+                  "type": "file",
+                  "uuid": "ff3f690f-6b3f-40b9-a32d-dea336cdeba2",
+                  "src": "/D:/Downlods_new/sea.png"
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{base_url}}/products/Create.php",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "products",
+                "Create.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/products/Delete.php/12",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "products",
+                "Delete.php",
+                "12"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "raw",
+              "raw": "{\r\n    \"id\": \"11\",\r\n    \"name\": \"new keyboard new_2\",\r\n    \"code\": \"ABC11\",\r\n    \"description\": \"this is descriptionsssss\",\r\n    \"price\": \"160\",\r\n    \"supplier_id\": \"1\",\r\n    \"image\": \"\"\r\n}",
+              "options": {
+                "raw": {
+                  "language": "json"
+                }
+              }
+            },
+            "url": {
+              "raw": "{{base_url}}/products/Update.php/11",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "products",
+                "Update.php",
+                "11"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    },
+    {
+      "name": "Suppliers",
+      "item": [
+        {
+          "name": "Select All",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/suppliers/SelectAll.php",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "suppliers",
+                "SelectAll.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Select One",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/suppliers/SelectOne.php/3",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "suppliers",
+                "SelectOne.php",
+                "3"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Create",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": [
+                {
+                  "key": "name",
+                  "value": "Ahmed",
+                  "type": "text",
+                  "uuid": "142f47e5-1de9-4e80-b760-ff9cc1de1eea"
+                },
+                {
+                  "key": "phone",
+                  "value": "0120587469",
+                  "type": "text",
+                  "uuid": "24eb5d46-7eaa-41b6-ab4d-b33c7af1b782"
+                },
+                {
+                  "key": "email",
+                  "value": "ahmed@test.com",
+                  "type": "text",
+                  "uuid": "c5feb757-d90c-4f7a-9dd5-f2e4cada1a6a"
+                },
+                {
+                  "key": "birth_date",
+                  "value": "2005-01-01",
+                  "type": "text",
+                  "uuid": "aa2a0612-b831-44f6-bcf3-bb471e139adb",
+                  "disabled": true
+                }
+              ]
+            },
+            "url": {
+              "raw": "{{base_url}}/suppliers/Create.php",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "suppliers",
+                "Create.php"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Delete",
+          "request": {
+            "method": "DELETE",
+            "header": [],
+            "url": {
+              "raw": "{{base_url}}/suppliers/Delete.php/4",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "suppliers",
+                "Delete.php",
+                "4"
+              ]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "Update",
+          "request": {
+            "method": "POST",
+            "header": [],
+            "body": {
+              "mode": "formdata",
+              "formdata": []
+            },
+            "url": {
+              "raw": "{{base_url}}/suppliers/Update.php/3",
+              "host": [
+                "{{base_url}}"
+              ],
+              "path": [
+                "suppliers",
+                "Update.php",
+                "3"
+              ]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "",
+      "type": "default"
+    }
+  ]
+}
